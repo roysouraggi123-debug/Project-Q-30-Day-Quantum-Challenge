@@ -23,7 +23,7 @@
 - Exploring potential applications of quantum computing.
 - Getting introduced to IBM Quantum and Qiskit.
 
-## Handwritten Notes
+## Download Handwritten Notes
 
-The handwritten notes for Day 01 are available in this folder.
+[Click here to view the Day 01 handwritten notes](<Day_01_Quantum_Notes_Handwriting_Final%20(1).pdf>)
 
